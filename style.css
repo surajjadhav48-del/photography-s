@@ -1,0 +1,107 @@
+*{margin: 0; padding: 0; box-sizing: border-box;
+font-family: 'Josefin Sans' , sans-serif;}
+
+.carousel-inner img {
+    width: 100%;
+    height: 60%;
+  }
+
+  .about-section {
+  background: linear-gradient(135deg, #1c1c1c, #3a3a3a); /* dark gradient background */
+  padding: 80px 0;
+}
+
+.about-section h2 {
+  color: #00ffb3; /* stylish highlight color */
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.about-section p {
+  line-height: 1.8;
+  font-size: 1.1rem;
+  color: #e4e4e4;
+}
+
+.about-section .btn {
+  transition: all 0.3s ease-in-out;
+}
+
+.about-section .btn:hover {
+  background: #00ffb3;
+  color: #111;
+  transform: translateY(-3px);
+}
+
+.aboutimg {
+  border: 6px solid #fff;
+  transition: transform 0.4s ease-in-out;
+}
+
+.aboutimg:hover {
+  transform: scale(1.05);
+}
+
+.text-section {
+  padding: 80px 50px;  /* Increased top/bottom and left/right padding */
+}
+
+.text-section.text-center .title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  color: #222;
+  margin-bottom: 40px; /* More space below title */
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: inline-block;
+  position: relative;
+}
+
+.text-section.text-center .title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: -12px; /* more space under the underline */
+  transform: translateX(-50%);
+  width: 100px; /* wider underline */
+  height: 4px;
+  background: #00b894;
+  border-radius: 2px;
+}
+
+.text-section .description {
+  font-size: 1.2rem;
+  line-height: 2;   /* increased line height for better readability */
+  color: #555;
+  margin: 40px 0;  /* more space above and below paragraph */
+}
+
+.text-section strong {
+  color: #00b894;
+}
+
+.text-section em {
+  font-style: normal;
+  font-weight: 500;
+  color: #ff7675;
+}
+
+.btn-custom {
+  display: inline-block;
+  padding: 16px 40px;  /* bigger button */
+  background: #00b894;
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  margin-top: 30px;   /* extra space above button */
+}
+
+.btn-custom:hover {
+  background: #019870;
+  transform: translateY(-3px);
+  box-shadow: 0px 5px 15px rgba(0, 0, 0, 0.2);
+}
+
